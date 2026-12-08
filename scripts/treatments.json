@@ -1,0 +1,1130 @@
+[
+ {
+  "slug": "dermatologia-clinica",
+  "title": "Dermatología Clínica",
+  "intro": [
+   "Diagnosticamos y tratamos las condiciones de la piel con la precisión que solo da la experiencia clínica especializada, integrando inteligencia artificial para la detección temprana de lesiones y protocolos médicos de nivel internacional. Cada caso recibe un plan de tratamiento personalizado, guiado por especialistas certificados que dominan desde lo más común hasta lo más complejo en salud dérmica. Dermatología clínica de excelencia, pensada para cuidar su piel con el rigor que merece."
+  ],
+  "items": [
+   {
+    "name": "Diagnóstico y Seguimiento de Lunares con Inteligencia Artificial",
+    "problema": "Los lunares pueden presentar cambios sutiles que indiquen riesgo de transformación maligna, como en el caso del melanoma.",
+    "procedimiento": "Se realiza un mapeo digital con inteligencia artificial que permite el registro, análisis y seguimiento evolutivo de cada lunar en alta resolución.",
+    "puede": [
+     "Detectar precozmente lesiones sospechosas.",
+     "Establecer comparativas para evaluar cambios con el tiempo.",
+     "Optimizar el diagnóstico clínico del dermatólogo."
+    ],
+    "nopuede": [
+     "Prevenir la aparición de nuevos lunares.",
+     "Sustituir el criterio médico en caso de sospecha maligna."
+    ],
+    "resultados": "Mayor precisión diagnóstica, seguridad a largo plazo y prevención activa del cáncer de piel.",
+    "extra": [],
+    "img": "/img/t/Diagnostico-y-Seguimiento-de-Lunares-con-Inteligencia-Artificial.webp"
+   },
+   {
+    "name": "Lesiones Premalignas y Cáncer de Piel",
+    "problema": "Las lesiones premalignas como las queratosis actínicas pueden evolucionar a cáncer cutáneo si no se tratan a tiempo.",
+    "procedimiento": "Valoración clínica, dermatoscopia, biopsia si es necesario y tratamiento mediante crioterapia, láser, plasma, cirugía, medicamentos tópicos o tecnologías avanzadas.",
+    "puede": [
+     "Eliminar lesiones en estados iniciales.",
+     "Tratar eficazmente distintos tipos de cáncer cutáneo.",
+     "Disminuir el riesgo de progresión y recurrencia."
+    ],
+    "nopuede": [
+     "Prevenir por completo la aparición de nuevas lesiones si persiste la exposición solar.",
+     "Revertir el daño solar profundo."
+    ],
+    "resultados": "Control eficaz, tratamientos mínimamente invasivos y prevención de complicaciones graves.",
+    "extra": [],
+    "img": "/img/t/Lesiones-Premalignas-y-Cancer-de-Piel.webp"
+   },
+   {
+    "name": "Rosácea",
+    "problema": "Enfermedad inflamatoria crónica del rostro que provoca enrojecimiento, granos, vasos dilatados y piel sensible.",
+    "procedimiento": "Tratamiento médico adaptado al tipo de rosácea: tópicos, antibióticos orales, fotoprotección y sobre todo tecnologías como luz pulsada intensa o láser vascular.",
+    "puede": [
+     "Eliminar los síntomas",
+     "Controlar brotes inflamatorios.",
+     "Disminuir el enrojecimiento y los vasos visibles.",
+     "Mejorar la tolerancia y aspecto de la piel."
+    ],
+    "nopuede": [
+     "Curar de forma definitiva la enfermedad.",
+     "Evitar recaídas si no se siguen los cuidados indicados."
+    ],
+    "resultados": "Piel más estable, tono uniforme y reducción significativa de síntomas.",
+    "extra": [],
+    "img": "/img/t/Rosacea.webp"
+   },
+   {
+    "name": "Manchas en la Piel",
+    "problema": "Las manchas pueden ser de origen solar, hormonal o inflamatorio, y afectar la uniformidad del tono facial.",
+    "procedimiento": "Diagnóstico preciso de la causa de las manchas y tratamiento combinado con dermocosmética médica, peelings despigmentantes, y tecnologías láser avanzadas si se indica.",
+    "puede": [
+     "Aclarar notablemente las manchas.",
+     "Unificar el tono de la piel.",
+     "Prevenir su reaparición con cuidados adecuados."
+    ],
+    "nopuede": [
+     "Garantizar la desaparición completa en todos los casos.",
+     "Evitar nuevas manchas si persiste la exposición solar sin protección."
+    ],
+    "resultados": "Piel más luminosa, homogénea y visiblemente rejuvenecida.",
+    "extra": [],
+    "img": "/img/t/Manchas-en-la-Piel.webp"
+   },
+   {
+    "name": "Vitíligo",
+    "problema": "Enfermedad autoinmune que provoca pérdida de pigmento en zonas de la piel.",
+    "procedimiento": "Tratamiento médico personalizado que puede incluir fototerapia, láser, inmunomoduladores tópicos, antioxidantes y tecnologías regenerativas en casos seleccionados.",
+    "puede": [
+     "Estimular la repigmentación en ciertas áreas.",
+     "Detener la progresión en algunos casos.",
+     "Mejorar la autoestima del paciente."
+    ],
+    "nopuede": [
+     "Garantizar repigmentación completa.",
+     "Evitar recaídas o aparición de nuevas áreas afectadas."
+    ],
+    "resultados": "Repigmentación parcial o significativa, control clínico y acompañamiento a largo plazo.",
+    "extra": [],
+    "img": "/img/t/Vitiligo.webp"
+   },
+   {
+    "name": "Psoriasis",
+    "problema": "Enfermedad inflamatoria crónica que genera placas escamosas, rojas y dolorosas en la piel.",
+    "procedimiento": "Evaluación clínica integral y tratamiento con tópicos, terapias sistémicas, fototerapia o biológicos según la severidad.",
+    "puede": [
+     "Reducir la inflamación y el grosor de las placas.",
+     "Mejorar la calidad de vida.",
+     "Controlar los brotes a largo plazo."
+    ],
+    "nopuede": [
+     "Curar de forma definitiva la enfermedad.",
+     "Evitar la necesidad de tratamiento de mantenimiento."
+    ],
+    "resultados": "Piel más limpia, reducción significativa de síntomas y mayor bienestar general.",
+    "extra": [],
+    "img": "/img/t/Psoriasis.webp"
+   },
+   {
+    "name": "Seborrea y Dermatitis Seborreica",
+    "problema": "Condición crónica caracterizada por enrojecimiento, descamación y exceso de grasa en cara y cuero cabelludo.",
+    "procedimiento": "Tratamiento con productos médicos antifúngicos, reguladores del sebo, plasma de nitrógeno, crioterapia avanzada y tecnologías complementarias para mantener el control.",
+    "puede": [
+     "Controlar los brotes.",
+     "Mejorar la apariencia y confort de la piel.",
+     "Reducir la descamación y el enrojecimiento."
+    ],
+    "nopuede": [
+     "Curar definitivamente la enfermedad.",
+     "Evitar nuevos brotes si no se sigue el plan de mantenimiento."
+    ],
+    "resultados": "Piel más equilibrada, sin irritaciones y con brotes menos frecuentes.",
+    "extra": [],
+    "img": "/img/t/Seborrea-y-Dermatitis-Seborreica.webp"
+   },
+   {
+    "name": "Dermatitis Atópica",
+    "problema": "Enfermedad inflamatoria de la piel que causa picor intenso, sequedad y brotes recurrentes, sobre todo en niños.",
+    "procedimiento": "Diagnóstico clínico y tratamiento que combina hidratación intensiva, productos antiinflamatorios, control ambiental y en casos severos, terapia inmunológica, láser antiinflamatorio y regenerativo.",
+    "puede": [
+     "Reducir la frecuencia y severidad de los brotes.",
+     "Aliviar el picor y mejorar el sueño.",
+     "Restaurar la barrera cutánea."
+    ],
+    "nopuede": [
+     "Curar de forma definitiva.",
+     "Evitar brotes sin un buen control diario."
+    ],
+    "resultados": "Piel más hidratada, menos brotes y mejor calidad de vida para el paciente y su entorno.",
+    "extra": [],
+    "img": "/img/t/Dermatitis-Atopica.webp"
+   },
+   {
+    "name": "Otras Enfermedades de la Piel",
+    "problema": "Condiciones variadas como infecciones cutáneas, urticaria, liquen plano, enfermedades ampollosas, entre otras.",
+    "procedimiento": "Evaluación dermatológica especializada para cada caso y aplicación del tratamiento médico más adecuado: tópicos, orales, inmunoterapia o procedimientos si se requiere.",
+    "puede": [
+     "Resolver o controlar eficazmente la mayoría de las afecciones.",
+     "Prevenir complicaciones y mejorar el confort del paciente.",
+     "Adaptarse a la edad, tipo de piel y condiciones asociadas."
+    ],
+    "nopuede": [
+     "Sustituir un seguimiento médico en casos crónicos.",
+     "Prevenir todos los episodios en enfermedades con base inmunológica."
+    ],
+    "resultados": "Mejoría clínica visible, resolución de los síntomas y manejo seguro y profesional.",
+    "extra": [],
+    "img": "/img/t/Otras-Enfermedades-de-la-Piel.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Diagnostico-y-Seguimiento-de-Lunares-con-Inteligencia-Artificial.webp",
+   "/img/t/Lesiones-Premalignas-y-Cancer-de-Piel.webp",
+   "/img/t/Rosacea.webp",
+   "/img/t/Manchas-en-la-Piel.webp",
+   "/img/t/Vitiligo.webp",
+   "/img/t/Psoriasis.webp",
+   "/img/t/Seborrea-y-Dermatitis-Seborreica.webp",
+   "/img/t/Dermatitis-Atopica.webp",
+   "/img/t/Otras-Enfermedades-de-la-Piel.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "dermatologia-estetica",
+  "title": "Dermatología Estética",
+  "intro": [
+   "Combinamos ciencia médica y arte para devolverle a su piel firmeza, luminosidad y naturalidad, sin recurrir a cirugía. Con tecnología láser de última generación y técnicas de bioestimulación avanzadas, diseñamos tratamientos personalizados que corrigen, previenen y realzan, siempre respetando la expresión natural de su rostro. Estética médica de precisión, pensada para resultados que se notan, pero que nunca se sobreactúan."
+  ],
+  "items": [
+   {
+    "name": "Arrugas de Expresión Facial",
+    "problema": "Las líneas de expresión se forman por la contracción repetida de los músculos faciales y con el tiempo se hacen permanentes, envejeciendo el rostro.",
+    "procedimiento": "Aplicación de toxina botulínica en puntos estratégicos para relajar la musculatura responsable de las arrugas.",
+    "puede": [
+     "Suavizar líneas de frente, entrecejo y patas de gallo.",
+     "Prevenir la profundización de nuevas arrugas.",
+     "Lograr un aspecto más descansado y natural."
+    ],
+    "nopuede": [
+     "Corregir la flacidez o pérdida de volumen.",
+     "Eliminar arrugas profundas ya marcadas sin otros tratamientos complementarios."
+    ],
+    "resultados": "Rostro más relajado, expresión rejuvenecida y resultados visibles entre 3 y 7 días, con duración promedio de 4 a 6 meses.",
+    "extra": [
+     "Con 25 años de experiencia."
+    ],
+    "img": "/img/t/Arrugas-de-Expresion-Facial.webp"
+   },
+   {
+    "name": "Lifting Facial No Quirúrgico",
+    "problema": "Con el paso del tiempo, la piel pierde firmeza y elasticidad, provocando flacidez en mejillas, mandíbula o cuello.",
+    "procedimiento": "Combinación de tecnologías como radiofrecuencia fraccionada, ultrasonido focalizado y bioestimulación para tensar los tejidos sin cirugía.",
+    "puede": [
+     "Reafirmar progresivamente la piel.",
+     "Estimular la producción de colágeno.",
+     "Mejorar el contorno facial."
+    ],
+    "nopuede": [
+     "Sustituir un lifting quirúrgico en casos de flacidez avanzada.",
+     "Lograr cambios inmediatos tras una sola sesión."
+    ],
+    "resultados": "Mejoría progresiva de la firmeza, piel más tersa y resultados naturales sin tiempo de recuperación.",
+    "extra": [],
+    "img": "/img/t/Lifting-Facial-No-Quirurgico.webp"
+   },
+   {
+    "name": "Flacidez Facial y Corporal",
+    "problema": "La pérdida de firmeza en rostro, cuello, abdomen, brazos o muslos es común con la edad o cambios de peso.",
+    "procedimiento": "Se emplean tecnologías como plasma de helio y plasma de nitrógeno, radiofrecuencia médica, láser, micro agujas o ultrasonido combinado con bioestimuladores o tensores dérmicos. Todos estos tratamientos son no invasivos o mínimamente invasivos",
+    "puede": [
+     "Estimular colágeno en capas profundas.",
+     "Tonificar y mejorar la textura de la piel.",
+     "Retrasar la necesidad de cirugía en muchos casos."
+    ],
+    "nopuede": [
+     "Eliminar piel sobrante en casos extremos.",
+     "Sustituir la cirugía en pacientes con laxitud avanzada."
+    ],
+    "resultados": "Tono más firme, piel revitalizada y contornos mejor definidos tras varias sesiones.",
+    "extra": [],
+    "img": "/img/t/Flacidez-Facial-y-Corporal.webp"
+   },
+   {
+    "name": "Rellenos Dérmicos",
+    "problema": "La pérdida de volumen facial produce hundimientos, sombras y aspecto cansado.",
+    "procedimiento": "Infiltración de ácido hialurónico de alta pureza en zonas estratégicas como ojeras, pómulos, labios o surcos.",
+    "puede": [
+     "Restaurar volumen de forma armoniosa.",
+     "Definir contornos y mejorar proporciones.",
+     "Hidratar y mejorar la calidad de la piel."
+    ],
+    "nopuede": [
+     "Tratar flacidez estructural sin apoyo de otras técnicas.",
+     "Reemplazar un lifting en casos con caída marcada."
+    ],
+    "resultados": "Rostro rejuvenecido, equilibrado y natural con resultados inmediatos y duración de 9 a 18 meses según el producto.",
+    "extra": [],
+    "img": "/img/t/Rellenos-Dermicos.webp"
+   },
+   {
+    "name": "Bioestimuladores de Colágeno",
+    "problema": "La pérdida progresiva de colágeno lleva a una piel más delgada, apagada y con menor firmeza.",
+    "procedimiento": "Inyecciones de agentes bioestimuladores que inducen la producción natural de colágeno a mediano y largo plazo.",
+    "puede": [
+     "Mejorar notablemente la calidad y grosor de la piel.",
+     "Reafirmar de forma gradual y natural.",
+     "Rejuvenecer sin cambiar la expresión."
+    ],
+    "nopuede": [
+     "Lograr resultados inmediatos.",
+     "Corregir exceso de piel o flacidez severa por sí solo."
+    ],
+    "resultados": "Piel visiblemente más firme, saludable y joven en semanas, con duración prolongada y efecto acumulativo.",
+    "extra": [],
+    "img": "/img/t/Bioestimuladores-de-Colageno.webp"
+   },
+   {
+    "name": "Tratamiento para Cicatrices de Acné",
+    "problema": "Las cicatrices del acné pueden dejar marcas permanentes, hundimientos o alteraciones de la textura facial.",
+    "procedimiento": "Evaluación dermatológica y aplicación de técnicas combinadas como láser fraccionado, plasma de nitrógeno, micro agujas con radiofrecuencia, peelings médicos o subcisión.",
+    "puede": [
+     "Suavizar la textura irregular de la piel.",
+     "Mejorar visiblemente la apariencia de las cicatrices.",
+     "Estimular colágeno en profundidad."
+    ],
+    "nopuede": [
+     "Borrar completamente cicatrices profundas.",
+     "Mostrar resultados inmediatos con una sola sesión."
+    ],
+    "resultados": "Piel más uniforme, mejora progresiva de la textura y mayor confianza del paciente.",
+    "extra": [],
+    "img": "/img/t/Tratamiento-para-Cicatrices-de-Acne.webp"
+   },
+   {
+    "name": "Corrección de Cicatrices Quirúrgicas y Traumáticas",
+    "problema": "Las cicatrices visibles pueden afectar tanto la apariencia como la autoestima, especialmente en zonas expuestas.",
+    "procedimiento": "Tratamientos personalizados con láseres médicos, infiltraciones, plasma de nitrógeno o cirugía correctiva según el tipo de cicatriz.",
+    "puede": [
+     "Atenuar la visibilidad de la cicatriz.",
+     "Mejorar su color, relieve y textura.",
+     "Prevenir cicatrices hipertróficas en fases tempranas."
+    ],
+    "nopuede": [
+     "Eliminar por completo todas las cicatrices.",
+     "Garantizar un resultado idéntico al tejido sano."
+    ],
+    "resultados": "Cicatrices menos notorias, piel más uniforme y mayor bienestar estético y emocional.",
+    "extra": [],
+    "img": "/img/t/Correccion-de-Cicatrices-Quirurgicas-y-Traumaticas.webp"
+   },
+   {
+    "name": "Reducción y Tratamiento de Estrías",
+    "problema": "Las estrías aparecen por cambios bruscos en la piel (embarazo, crecimiento, pérdida de peso) y resultan difíciles de tratar sin intervención médica.",
+    "procedimiento": "Combinación de microagujas, láser no ablativo, peelings y bioestimulación para regenerar el colágeno en las zonas afectadas.",
+    "puede": [
+     "Mejorar notablemente la textura y color de las estrías.",
+     "Estimular la regeneración cutánea.",
+     "Reducir la profundidad y visibilidad."
+    ],
+    "nopuede": [
+     "Eliminar completamente estrías muy antiguas.",
+     "Prevenir la aparición de nuevas si continúan los factores desencadenantes."
+    ],
+    "resultados": "Piel más lisa, estrías menos visibles y mejor apariencia general de la zona tratada.",
+    "extra": [],
+    "img": "/img/t/Reduccion-y-Tratamiento-de-Estrias.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Arrugas-de-Expresion-Facial.webp",
+   "/img/t/Lifting-Facial-No-Quirurgico.webp",
+   "/img/t/Flacidez-Facial-y-Corporal.webp",
+   "/img/t/Rellenos-Dermicos.webp",
+   "/img/t/Bioestimuladores-de-Colageno.webp",
+   "/img/t/Tratamiento-para-Cicatrices-de-Acne.webp",
+   "/img/t/Correccion-de-Cicatrices-Quirurgicas-y-Traumaticas.webp",
+   "/img/t/Reduccion-y-Tratamiento-de-Estrias.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "unidad-de-cancer-de-piel-2",
+  "title": "Unidad de Cáncer de Piel",
+  "intro": [
+   "Ofrecemos tratamiento láser especializado para cáncer de piel, con un enfoque integral que va desde la detección hasta la resolución. Integramos inteligencia artificial y mapeo corporal de alta resolución para identificar lesiones sospechosas en etapas tempranas, y contamos con las alternativas terapéuticas más avanzadas de la región, incluyendo cirugía micrográfica de Mohs y tecnología láser de precisión. Una unidad dedicada exclusivamente a proteger su piel, respaldada por especialistas certificados y más de 17 años de experiencia oncológica dermatológica."
+  ],
+  "items": [
+   {
+    "name": "Diagnóstico",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [],
+    "img": "/img/t/Diagnostico-y-Seguimiento-de-Lunares-con-Inteligencia-Artificial.webp"
+   },
+   {
+    "name": "Diagnóstico y Seguimiento de Lunares con Inteligencia Artificial",
+    "problema": "Algunos lunares pueden evolucionar hacia lesiones malignas. Su seguimiento riguroso es esencial para prevenir el cáncer de piel.",
+    "procedimiento": "Evaluación digital mediante dermatoscopia computarizada y algoritmos de inteligencia artificial para analizar cambios en color, forma y simetría.",
+    "puede": [
+     "Detectar precozmente cambios sospechosos.",
+     "Apoyar el diagnóstico médico.",
+     "Permitir un seguimiento seguro y personalizado."
+    ],
+    "nopuede": [
+     "Sustituir la biopsia o el criterio médico en lesiones dudosas.",
+     "Evitar la aparición de nuevos lunares."
+    ],
+    "resultados": "Prevención activa y detección temprana de lesiones malignas con alta precisión.",
+    "extra": [],
+    "img": "/img/t/Diagnostico-y-Seguimiento-de-Lunares-con-Inteligencia-Artificial.webp"
+   },
+   {
+    "name": "Mapeo Computarizado de Lunares y Detección Temprana de Cáncer de Piel",
+    "problema": "El melanoma es uno de los cánceres cutáneos más agresivos y puede desarrollarse a partir de lunares.",
+    "procedimiento": "Captura de imágenes de todo el cuerpo con sistemas digitales de alta resolución, que permiten comparar los lunares con el tiempo y detectar nuevas lesiones.",
+    "puede": [
+     "Facilitar el diagnóstico precoz.",
+     "Identificar lunares que deben extirparse preventivamente.",
+     "Reducir riesgos en pacientes con antecedentes familiares o múltiples lunares."
+    ],
+    "nopuede": [
+     "Reemplazar el examen físico.",
+     "Evitar que aparezcan nuevos lunares de riesgo."
+    ],
+    "resultados": "Control completo de la evolución de los lunares, mejorando la prevención del cáncer cutáneo.",
+    "extra": [],
+    "img": "/img/t/Mapeo-Computarizado-de-Lunares-y-Deteccion-Temprana-de-Cancer-de-Piel.webp"
+   },
+   {
+    "name": "Tratamientos (Para el cáncer de piel)",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [],
+    "img": "/img/t/Tratamiento-del-Cancer-de-Piel-con-Laser.webp"
+   },
+   {
+    "name": "Cirugía de Mohs para Cáncer de Piel",
+    "problema": "Cánceres cutáneos como el carcinoma basocelular o espinocelular que requieren tratamiento quirúrgico preciso.",
+    "procedimiento": "Cirugía micrográfica de Mohs, que permite extirpar el tumor con análisis inmediato de los márgenes hasta su completa eliminación.",
+    "puede": [
+     "Lograr una tasa de curación superior al 98%.",
+     "Conservar al máximo el tejido sano.",
+     "Ofrecer el mejor resultado estético posible."
+    ],
+    "nopuede": [
+     "Aplicarse en todos los tipos de cáncer cutáneo.",
+     "Evitar nuevas lesiones en pieles con daño solar severo."
+    ],
+    "resultados": "Eliminación completa del tumor con la máxima precisión y menor impacto estético.",
+    "extra": [],
+    "img": "/img/t/Cirugia-de-Mohs-para-Cancer-de-Piel.webp"
+   },
+   {
+    "name": "Tratamiento del Cáncer de Piel con Láser",
+    "problema": "Algunos tipos de cáncer cutáneo en fases iniciales pueden tratarse con tecnología láser.",
+    "procedimiento": "Se emplean láseres médicos específicos que actúan sobre células malignas con precisión milimétrica.",
+    "puede": [
+     "Tratar lesiones superficiales sin cirugía.",
+     "Complementar tratamientos quirúrgicos.",
+     "Ser una opción para pacientes no aptos para cirugía."
+    ],
+    "nopuede": [
+     "Reemplazar la cirugía en tumores invasivos.",
+     "Evitar recurrencias sin seguimiento adecuado."
+    ],
+    "resultados": "Tratamiento eficaz y conservador para lesiones bien seleccionadas.",
+    "extra": [],
+    "img": "/img/t/Tratamiento-del-Cancer-de-Piel-con-Laser.webp"
+   },
+   {
+    "name": "Prevención del Cáncer de Piel con Terapias Láser y Avanzadas",
+    "problema": "La piel con daño solar crónico está en mayor riesgo de desarrollar lesiones precancerosas o cáncer cutáneo.",
+    "procedimiento": "Aplicación de terapias preventivas como luz pulsada, láser de CO₂ fraccionado o terapia fotodinámica para regenerar la piel dañada.",
+    "puede": [
+     "Reducir el número de lesiones nuevas.",
+     "Mejorar la calidad de la piel.",
+     "Controlar pacientes de alto riesgo."
+    ],
+    "nopuede": [
+     "Prevenir completamente el cáncer si no se evita la exposición solar.",
+     "Sustituir controles dermatológicos regulares."
+    ],
+    "resultados": "Piel más sana, menor carga lesional y prevención activa a largo plazo.",
+    "extra": [],
+    "img": "/img/t/Prevencion-del-Cancer-de-Piel-con-Terapias-Laser-y-Avanzadas.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Diagnostico-y-Seguimiento-de-Lunares-con-Inteligencia-Artificial.webp",
+   "/img/t/Mapeo-Computarizado-de-Lunares-y-Deteccion-Temprana-de-Cancer-de-Piel.webp",
+   "/img/t/Cirugia-de-Mohs-para-Cancer-de-Piel.webp",
+   "/img/t/Tratamiento-del-Cancer-de-Piel-con-Laser.webp",
+   "/img/t/Prevencion-del-Cancer-de-Piel-con-Terapias-Laser-y-Avanzadas.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "cirugia-plastica",
+  "title": "Cirugía Plástica",
+  "intro": [
+   "Diseñamos resultados naturales y armónicos a través de procedimientos quirúrgicos de alta precisión, ejecutados por cirujanos certificados con amplia trayectoria en rejuvenecimiento facial, corporal y cirugía reconstructiva. Cada intervención se planifica de forma individualizada, combinando técnica quirúrgica avanzada y tecnología láser complementaria para resultados seguros y duraderos. Cirugía plástica de excelencia, donde cada detalle se piensa para realzar su belleza natural con el más alto estándar médico."
+  ],
+  "items": [
+   {
+    "name": "Lifting Facial",
+    "problema": "Flacidez moderada a severa en rostro y cuello, pérdida de definición mandibular y pliegues profundos.",
+    "procedimiento": "Cirugía estética que reposiciona tejidos profundos y elimina el exceso de piel, mejorando el contorno facial.",
+    "puede": [
+     "Rejuvenecer el rostro entre 8 y 10 años.",
+     "Restaurar la firmeza facial.",
+     "Mejorar el perfil sin alterar la expresión."
+    ],
+    "nopuede": [
+     "Corregir arrugas finas o daño solar superficial.",
+     "Detener el envejecimiento."
+    ],
+    "resultados": "Rejuvenecimiento global del rostro con resultados naturales y duraderos.",
+    "extra": [],
+    "img": "/img/t/Lifting-Facial.webp"
+   },
+   {
+    "name": "Lifting de Cuello y Contorno Mandibular",
+    "problema": "Pérdida del ángulo mandibular, papada y flacidez en cuello.",
+    "procedimiento": "Cirugía estética que puede combinarse con tecnologías como Renuvion, Ignite RF, Attiva o bioestimuladores para redefinir el perfil inferior.",
+    "puede": [
+     "Mejorar la línea mandibular y el cuello.",
+     "Aumentar la tensión cutánea.",
+     "Rejuvenecer el tercio inferior del rostro."
+    ],
+    "nopuede": [
+     "Corregir daño superficial o irregularidades pigmentarias.",
+     "Ofrecer resultados si no se realiza una correcta indicación quirúrgica."
+    ],
+    "resultados": "Perfil más definido, cuello más firme y armonía facial.",
+    "extra": [],
+    "img": "/img/t/Lifting-de-Cuello-y-Contorno-Mandibular.webp"
+   },
+   {
+    "name": "Blefaroplastia (Cirugía de Párpados)",
+    "problema": "Exceso de piel o bolsas grasas en párpados que dan apariencia de fatiga.",
+    "procedimiento": "Cirugía ambulatoria que elimina piel redundante y grasa acumulada en párpados superiores o inferiores.",
+    "puede": [
+     "Abrir la mirada.",
+     "Rejuvenecer el contorno ocular.",
+     "Mejorar el campo visual en algunos casos."
+    ],
+    "nopuede": [
+     "Corregir arrugas finas de párpados si no se complementa con otros tratamientos.",
+     "Cambiar la forma del ojo sin cirugía específica."
+    ],
+    "resultados": "Mirada más fresca, joven y expresiva.",
+    "extra": [],
+    "img": "/img/t/Blefaroplastia-Cirugia-de-Parpados.webp"
+   },
+   {
+    "name": "Otoplastia (Corrección de Orejas Prominentes)",
+    "problema": "Orejas separadas del cráneo o con forma inadecuada desde la infancia.",
+    "procedimiento": "Cirugía que corrige la posición y forma de las orejas mediante incisiones detrás del pabellón auricular.",
+    "puede": [
+     "Armonizar la proporción del rostro.",
+     "Mejorar la autoestima desde edades tempranas.",
+     "Ofrecer resultados permanentes."
+    ],
+    "nopuede": [
+     "Cambiar la audición.",
+     "Corregir otros defectos sin abordaje específico."
+    ],
+    "resultados": "Orejas más simétricas, proporcionales y estéticamente integradas.",
+    "extra": [],
+    "img": "/img/t/Otoplastia-Correccion-de-Orejas-Prominentes.webp"
+   },
+   {
+    "name": "Cirugía Reconstructiva",
+    "problema": "Lesiones, defectos congénitos o secuelas de cáncer de piel que alteran la forma y función de una zona del cuerpo.",
+    "procedimiento": "Cirugías adaptadas a cada necesidad, con técnicas de injertos, colgajos o reconstrucción estética y funcional.",
+    "puede": [
+     "Restaurar la función y apariencia.",
+     "Minimizar secuelas físicas y emocionales.",
+     "Integrarse con otros procedimientos estéticos."
+    ],
+    "nopuede": [
+     "Reproducir exactamente la anatomía original.",
+     "Evitar cicatrices, aunque estas se minimizan."
+    ],
+    "resultados": "Recuperación integral con enfoque médico y estético.",
+    "extra": [],
+    "img": "/img/t/Cirugia-Reconstructiva.webp"
+   },
+   {
+    "name": "Aumento y Reducción Mamaria",
+    "problema": "Desequilibrio del volumen mamario o molestias funcionales por hipertrofia mamaria.",
+    "procedimiento": "Colocación de implantes o reducción quirúrgica, adaptada a la anatomía y deseos del paciente.",
+    "puede": [
+     "Armonizar la silueta corporal.",
+     "Mejorar la autoestima.",
+     "Aliviar molestias físicas en casos de reducción."
+    ],
+    "nopuede": [
+     "Evitar cambios por embarazo, lactancia o peso.",
+     "Eliminar el riesgo de cicatrices visibles."
+    ],
+    "resultados": "Senos proporcionados, firmes y con forma natural.",
+    "extra": [],
+    "img": "/img/t/Aumento-y-Reduccion-Mamaria.webp"
+   },
+   {
+    "name": "Láser Facial Intensivo con Anestesia",
+    "problema": "Arrugas, poros dilatados, cicatrices, manchas y textura envejecida.",
+    "procedimiento": "Láser fraccionado de alta potencia realizado bajo anestesia tópica o local, para una renovación profunda de la piel.",
+    "puede": [
+     "Estimular colágeno en profundidad.",
+     "Mejorar visiblemente la textura, tono y firmeza.",
+     "Atenuar manchas y cicatrices."
+    ],
+    "nopuede": [
+     "Evitar un tiempo corto de recuperación.",
+     "Eliminar arrugas profundas sin varias sesiones."
+    ],
+    "resultados": "Piel más joven, luminosa y uniforme con efecto progresivo",
+    "extra": [],
+    "img": "/img/t/Laser-Facial-Intensivo-con-Anestesia.webp"
+   },
+   {
+    "name": "Cirugía de Contorno Corporal",
+    "problema": "Acúmulos de grasa o flacidez en abdomen, caderas, brazos o muslos, tras pérdida de peso o embarazo.",
+    "procedimiento": "– Liposucción, abdominoplastia o lifting corporal adaptado a la zona y necesidad del paciente. – Tensado corporal y facial con plasma de nitrógeno y plasma de helio.",
+    "puede": [
+     "Remodelar zonas específicas.",
+     "Mejorar contornos corporales.",
+     "Eliminar piel sobrante en casos indicados."
+    ],
+    "nopuede": [
+     "Sustituir dieta o ejercicio.",
+     "Prevenir el aumento de peso futuro."
+    ],
+    "resultados": "Cuerpo más definido, proporciones equilibradas y piel más firme.",
+    "extra": [],
+    "img": "/img/t/Cirugia-de-Contorno-Corporal.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Lifting-Facial.webp",
+   "/img/t/Lifting-de-Cuello-y-Contorno-Mandibular.webp",
+   "/img/t/Blefaroplastia-Cirugia-de-Parpados.webp",
+   "/img/t/Otoplastia-Correccion-de-Orejas-Prominentes.webp",
+   "/img/t/Cirugia-Reconstructiva.webp",
+   "/img/t/Aumento-y-Reduccion-Mamaria.webp",
+   "/img/t/Laser-Facial-Intensivo-con-Anestesia.webp",
+   "/img/t/Cirugia-de-Contorno-Corporal.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "clinica-de-acne-y-rosacea",
+  "title": "Clínica de Acné y Rosácea",
+  "intro": [
+   "Tratamos el acné en todas sus etapas con un enfoque médico integral, desde la adolescencia hasta la adultez, combinando protocolos personalizados y tecnología láser avanzada para controlar brotes y prevenir secuelas. Nuestro equipo especializado no solo trata el acné activo, sino que también aborda sus consecuencias, como cicatrices y manchas, con soluciones a la medida de cada tipo de piel. Una clínica dedicada por completo a devolverle claridad y confianza a su piel, en cada etapa de la vida."
+  ],
+  "items": [
+   {
+    "name": "Control y Tratamiento Integral del Acné y la Rosácea",
+    "problema": "El acné y la rosácea son enfermedades inflamatorias crónicas que afectan la piel del rostro, generando brotes, enrojecimiento, granos o pústulas que pueden dejar secuelas.",
+    "procedimiento": "Evaluación médica personalizada para definir un plan integral con medicamentos tópicos u orales, limpiezas médicas, peelings, bioestimulación, láser, plasma de nitrógeno y tecnologías específicas.",
+    "puede": [
+     "Disminuir inflamación, brotes y enrojecimiento.",
+     "Mejorar la textura y el tono de la piel.",
+     "Prevenir o reducir las secuelas."
+    ],
+    "nopuede": [
+     "Curar definitivamente estas condiciones (son crónicas).",
+     "Evitar recaídas sin un adecuado seguimiento."
+    ],
+    "resultados": "Piel más limpia, menos reactiva y mayor control a largo plazo.",
+    "extra": [],
+    "img": "/img/t/Control-y-Tratamiento-Integral-del-Acne.webp"
+   },
+   {
+    "name": "Acné en Adolescentes",
+    "problema": "El acné juvenil puede afectar la autoestima y dejar cicatrices si no se trata de manera adecuada desde el inicio.",
+    "procedimiento": "Tratamientos adaptados a la edad y tipo de piel: limpieza médica, tópicos, antibióticos si es necesario y educación en cuidado diario.",
+    "puede": [
+     "Controlar eficazmente los brotes.",
+     "Prevenir la aparición de cicatrices.",
+     "Mejorar la adherencia del paciente joven."
+    ],
+    "nopuede": [
+     "Corregir cicatrices ya establecidas sin tratamientos complementarios.",
+     "Mostrar mejorías inmediatas sin continuidad."
+    ],
+    "resultados": "Reducción notable del acné y mejoría progresiva en la apariencia y confianza del paciente",
+    "extra": [],
+    "img": "/img/t/Acne-en-Adolescentes.webp"
+   },
+   {
+    "name": "Acné en Adultos",
+    "problema": "Brotes inflamatorios persistentes después de los 25 años, comúnmente asociados a estrés, hormonas o cosméticos.",
+    "procedimiento": "Abordaje integral con tratamiento médico, estudios hormonales si es necesario, control dermocosmético y procedimientos complementarios.",
+    "puede": [
+     "Tratar brotes activos y lesiones profundas.",
+     "Controlar la oleosidad y reactividad cutánea.",
+     "Mejorar el aspecto general de la piel."
+    ],
+    "nopuede": [
+     "Prevenir 100% el acné sin cambios de hábitos.",
+     "Corregir cicatrices sin procedimientos adicionales."
+    ],
+    "resultados": "Piel más estable, brotes menos frecuentes y mejor respuesta a largo plazo.",
+    "extra": [],
+    "img": "/img/t/Acne-en-Adultos.webp"
+   },
+   {
+    "name": "Manejo de Secuelas y Cicatrices de Acné",
+    "problema": "Las cicatrices por acné pueden dejar marcas hundidas, pigmentaciones o irregularidades difíciles de disimular.",
+    "procedimiento": "Combinación de técnicas según el tipo de cicatriz: láser, radiofrecuencia, plasma de nitrógeno, plasma de helio, subcisión, peelings, bioestimulación o microagujas.",
+    "puede": [
+     "Atenuar visiblemente las marcas.",
+     "Estimular la regeneración de la piel.",
+     "Mejorar la textura y firmeza."
+    ],
+    "nopuede": [
+     "Borrar completamente cicatrices antiguas.",
+     "Lograr resultados óptimos sin varias sesiones."
+    ],
+    "resultados": "Piel más uniforme, cicatrices más suaves y mejoras estéticas progresivas.",
+    "extra": [],
+    "img": "/img/t/Manejo-de-Secuelas-y-Cicatrices-de-Acne.webp"
+   },
+   {
+    "name": "Láser y Tecnologías Avanzadas para Acné y Rosácea",
+    "problema": "Inflamación persistente, lesiones activas o vasos visibles en acné inflamatorio y rosácea.",
+    "procedimiento": "Láseres médicos y luz pulsada intensa (IPL) que actúan sobre el enrojecimiento, bacterias y capilares dilatados.",
+    "puede": [
+     "Reducir el enrojecimiento facial.",
+     "Mejorar el control de brotes.",
+     "Atenuar marcas residuales."
+    ],
+    "nopuede": [
+     "Sustituir el tratamiento médico de base.",
+     "Corregir secuelas profundas sin otras técnicas."
+    ],
+    "resultados": "Piel más clara, menor reactividad y complemento ideal a los tratamientos médicos.",
+    "extra": [],
+    "img": "/img/t/Laser-y-Tecnologias-Avanzadas-para-Acne.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Control-y-Tratamiento-Integral-del-Acne.webp",
+   "/img/t/Acne-en-Adolescentes.webp",
+   "/img/t/Acne-en-Adultos.webp",
+   "/img/t/Manejo-de-Secuelas-y-Cicatrices-de-Acne.webp",
+   "/img/t/Laser-y-Tecnologias-Avanzadas-para-Acne.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "clinica-capilar",
+  "title": "Clínica Capilar",
+  "intro": [
+   "Abordamos la salud del cabello y cuero cabelludo con un enfoque médico de precisión, iniciando con diagnóstico computarizado y consulta especializada con tricóloga para identificar la causa exacta de cada caso. A partir de ahí, diseñamos tratamientos personalizados que combinan bioestimulación capilar y tecnologías avanzadas como Hydrafacial capilar, enfocados en fortalecer, regenerar y prevenir la caída. Ciencia capilar de vanguardia, pensada para tratar la raíz del problema, no solo el síntoma."
+  ],
+  "items": [
+   {
+    "name": "Diagnóstico y Seguimiento Computarizado de la Caída de Cabello (Tricholab)",
+    "problema": "Caída de cabello anormal, debilitamiento o pérdida de densidad sin causa aparente.",
+    "procedimiento": "Evaluación digital con tricoscopia de alta resolución que analiza el grosor, densidad y ciclo del folículo piloso.",
+    "puede": [
+     "Identificar la causa precisa.",
+     "Permitir un seguimiento comparativo.",
+     "Guiar el tratamiento más adecuado."
+    ],
+    "nopuede": [
+     "Detener la caída sin tratamiento médico posterior.",
+     "Prevenir nuevas alteraciones si no se controlan los factores de fondo."
+    ],
+    "resultados": "Diagnóstico claro, plan terapéutico personalizado y monitoreo eficaz.",
+    "extra": [],
+    "img": "/img/t/Diagnostico-y-Seguimiento-Computarizado-de-la-Caida-de-Cabello-Tricholab.webp"
+   },
+   {
+    "name": "Consulta Especializada por Tricóloga",
+    "problema": "Trastornos complejos del cabello y cuero cabelludo, como alopecia, efluvio telógeno, dermatitis o enfermedades autoinmunes.",
+    "procedimiento": "Evaluación médica integral por una especialista en salud capilar, con exámenes clínicos, análisis y tratamiento personalizado.",
+    "puede": [
+     "Identificar enfermedades del cuero cabelludo.",
+     "Establecer tratamientos médicos y regenerativos.",
+     "Brindar una guía completa para el cuidado capilar."
+    ],
+    "nopuede": [
+     "Recuperar folículos ya atrofiados.",
+     "Actuar eficazmente sin compromiso del paciente."
+    ],
+    "resultados": "Plan terapéutico claro, seguimiento efectivo y mejora progresiva de la salud capilar.",
+    "extra": [],
+    "img": "/img/t/Consulta-Especializada-por-Tricologa.webp"
+   },
+   {
+    "name": "Tratamiento de la Caída de Cabello Según su Causa Específica",
+    "problema": "Diferentes tipos de alopecia requieren enfoques específicos, como androgenética, hormonal, cicatricial o carencial.",
+    "procedimiento": "Tratamiento médico y complementario adaptado a la causa, con terapias tópicas, orales, hormonales o regenerativas.",
+    "puede": [
+     "Detener la caída activa.",
+     "Estimular el crecimiento en áreas viables.",
+     "Mejorar la densidad capilar."
+    ],
+    "nopuede": [
+     "Regenerar cabello en zonas sin folículos.",
+     "Actuar sin constancia del paciente."
+    ],
+    "resultados": "Menor caída, cabello más fuerte y recuperación visible en meses.",
+    "extra": [],
+    "img": "/img/t/Tratamiento-de-la-Caida-de-Cabello-Segun-su-Causa-Especifica.webp"
+   },
+   {
+    "name": "Bioestimulación Capilar y Regeneración del Folículo",
+    "problema": "Debilitamiento progresivo del cabello por alteraciones hormonales, estrés o factores genéticos.",
+    "procedimiento": "Inyecciones de factores regenerativos en el cuero cabelludo, con tecnologías como mesoterapia, PRP o radiofrecuencia.",
+    "puede": [
+     "Estimular folículos activos.",
+     "Mejorar el grosor del cabello.",
+     "Complementar tratamientos médicos."
+    ],
+    "nopuede": [
+     "Regenerar folículos atrofiados.",
+     "Sustituir tratamiento farmacológico si se requiere."
+    ],
+    "resultados": "Cabello más fuerte, más volumen y reducción de la caída.",
+    "extra": [],
+    "img": "/img/t/Bioestimulacion-Capilar-y-Regeneracion-del-Foliculo.webp"
+   },
+   {
+    "name": "Hydrafacial Capilar",
+    "problema": "Cuero cabelludo congestionado, con exceso de sebo, residuos o irritación.",
+    "procedimiento": "Limpieza profunda y exfoliación no invasiva que permite oxigenar y preparar el cuero cabelludo para tratamientos activos.",
+    "puede": [
+     "Mejorar la salud del cuero cabelludo.",
+     "Aumentar la absorción de principios activos.",
+     "Favorecer el crecimiento capilar."
+    ],
+    "nopuede": [
+     "Tratar por sí solo causas hormonales o autoinmunes.",
+     "Sustituir tratamiento médico si hay enfermedad activa."
+    ],
+    "resultados": "Cuero cabelludo más limpio, fresco y equilibrado.",
+    "extra": [],
+    "img": "/img/t/Hydrafacial-Capilar.webp"
+   },
+   {
+    "name": "Hair Care (Productos recomendados)",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [
+     "Consulta de productos en ➝ www.tabushdermashop.com → Categoría “Hair Care”."
+    ],
+    "img": null
+   }
+  ],
+  "imgs": [
+   "/img/t/Diagnostico-y-Seguimiento-Computarizado-de-la-Caida-de-Cabello-Tricholab.webp",
+   "/img/t/Consulta-Especializada-por-Tricologa.webp",
+   "/img/t/Tratamiento-de-la-Caida-de-Cabello-Segun-su-Causa-Especifica.webp",
+   "/img/t/Bioestimulacion-Capilar-y-Regeneracion-del-Foliculo.webp",
+   "/img/t/Hydrafacial-Capilar.webp",
+   "/img/t/transparente.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "clinica-de-unas",
+  "title": "Clínica de Uñas",
+  "intro": [
+   "Tratamos la salud de sus uñas con un enfoque médico especializado, desde la consulta diagnóstica hasta el manejo de condiciones como onicomicosis y uñas encarnadas, combinando tratamiento clínico y tecnología láser de precisión. Complementamos cada plan con pedicure clínico y terapias regenerativas para uñas frágiles, siempre bajo supervisión profesional. Cuidado podológico de alto nivel, donde la estética y la salud van de la mano."
+  ],
+  "items": [
+   {
+    "name": "Consulta Especializada con Doctora en Patologías Ungueales",
+    "problema": "Las uñas pueden presentar infecciones, alteraciones de crecimiento, dolor, engrosamiento o deformidades que requieren valoración especializada.",
+    "procedimiento": "Evaluación médica clínica con dermatoscopia ungueal y diagnóstico diferencial de patologías de la lámina y matriz ungueal.",
+    "puede": [
+     "Identificar con precisión la causa del problema.",
+     "Evitar tratamientos inadecuados.",
+     "Ofrecer alternativas médicas y quirúrgicas eficaces."
+    ],
+    "nopuede": [
+     "Corregir cambios estructurales sin intervención médica.",
+     "Garantizar la resolución si no hay seguimiento."
+    ],
+    "resultados": "Diagnóstico certero y plan de tratamiento seguro, adaptado a cada caso.",
+    "extra": [],
+    "img": "/img/t/Consulta-Especializada-con-Doctora-en-Patologias-Ungueales.webp"
+   },
+   {
+    "name": "Tratamiento Médico para Onicomicosis (Hongos en Uñas)",
+    "problema": "Infecciones por hongos en las uñas que causan cambios de color, engrosamiento y fragilidad.",
+    "procedimiento": "Uso de medicamentos antifúngicos orales o tópicos, combinados con protocolos láser en casos resistentes.",
+    "puede": [
+     "Eliminar la infección en la mayoría de los casos.",
+     "Mejorar la apariencia y salud de la uña.",
+     "Prevenir reinfecciones con seguimiento."
+    ],
+    "nopuede": [
+     "Mostrar mejoría inmediata (el crecimiento sano es lento).",
+     "Eliminar por completo infecciones muy profundas en una sola fase."
+    ],
+    "resultados": "Uñas más sanas, sin olor ni engrosamiento progresivo.",
+    "extra": [],
+    "img": "/img/t/Tratamiento-Medico-para-Onicomicosis-Hongos-en-Unas.webp"
+   },
+   {
+    "name": "Láser para Onicomicosis y Regeneración de Uñas",
+    "problema": "Onicomicosis crónica o resistente a tratamientos convencionales.",
+    "procedimiento": "Aplicación de energía láser que actúa sobre el hongo sin dañar el tejido sano, favoreciendo la regeneración ungueal.",
+    "puede": [
+     "Mejorar la eficacia del tratamiento antifúngico.",
+     "Acelerar la respuesta clínica.",
+     "Ser alternativa no invasiva y segura."
+    ],
+    "nopuede": [
+     "Reemplazar medicación oral en infecciones extensas.",
+     "Mostrar cambios visibles sin el crecimiento progresivo de la uña."
+    ],
+    "resultados": "Uñas con crecimiento más limpio, progresiva recuperación y sin dolor.",
+    "extra": [],
+    "img": "/img/t/Laser-para-Onicomicosis-y-Regeneracion-de-Unas.webp"
+   },
+   {
+    "name": "Pedicure Clínico y Manejo de Uñas Engrosadas",
+    "problema": "Uñas con engrosamiento, deformación o lesiones acumuladas por traumatismos, hongos o mala técnica de corte.",
+    "procedimiento": "Limpieza profesional realizada por personal clínico capacitado, con instrumental estéril y técnica médica.",
+    "puede": [
+     "Eliminar material queratósico.",
+     "Disminuir molestias y riesgo de infecciones.",
+     "Facilitar el tratamiento dermatológico posterior."
+    ],
+    "nopuede": [
+     "Corregir la estructura interna de la uña sin tratamiento continuo.",
+     "Tratar enfermedades ungueales complejas por sí solo."
+    ],
+    "resultados": "Uñas más limpias, manejables y estéticamente saludables.",
+    "extra": [],
+    "img": "/img/t/Pedicure-Clinico-y-Manejo-de-Unas-Engrosadas.webp"
+   },
+   {
+    "name": "Corrección de Uñas Encarnadas y Deformidades Ungueales",
+    "problema": "Uñas que crecen hacia los laterales generando inflamación, dolor o infecciones recurrentes.",
+    "procedimiento": "Tratamientos conservadores o quirúrgicos ambulatorios para corregir el crecimiento anómalo.",
+    "puede": [
+     "Eliminar la molestia y prevenir infecciones.",
+     "Evitar recurrencias.",
+     "Recuperar la forma de la uña."
+    ],
+    "nopuede": [
+     "Curar la deformidad si no se trata adecuadamente.",
+     "Evitar la necesidad de intervención en casos avanzados."
+    ],
+    "resultados": "Alivio inmediato del dolor, cicatrización rápida y crecimiento más controlado.",
+    "extra": [],
+    "img": "/img/t/Correccion-de-Unas-Encarnadas-y-Deformidades-Ungueales.webp"
+   },
+   {
+    "name": "Terapias para Uñas Frágiles y Quebradizas",
+    "problema": "Uñas débiles, que se rompen fácilmente, con capas o sin brillo natural.",
+    "procedimiento": "Revisión clínica, suplementación y aplicación de activos fortalecedores tópicos.",
+    "puede": [
+     "Reforzar la lámina ungueal.",
+     "Mejorar el aspecto y resistencia de la uña.",
+     "Estimular un crecimiento más saludable."
+    ],
+    "nopuede": [
+     "Corregir alteraciones estructurales severas.",
+     "Mostrar efecto inmediato si no se respeta el ciclo ungueal."
+    ],
+    "resultados": "Uñas más fuertes, lisas y resistentes al quiebre.",
+    "extra": [
+     "Nail Care disponible en cualquiera de nuestras sedes de Tabush Dermashop."
+    ],
+    "img": "/img/t/Terapias-para-Unas-Fragiles-y-Quebradizas.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Consulta-Especializada-con-Doctora-en-Patologias-Ungueales.webp",
+   "/img/t/Tratamiento-Medico-para-Onicomicosis-Hongos-en-Unas.webp",
+   "/img/t/Laser-para-Onicomicosis-y-Regeneracion-de-Unas.webp",
+   "/img/t/Pedicure-Clinico-y-Manejo-de-Unas-Engrosadas.webp",
+   "/img/t/Correccion-de-Unas-Encarnadas-y-Deformidades-Ungueales.webp",
+   "/img/t/Terapias-para-Unas-Fragiles-y-Quebradizas.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "contorno-corporal",
+  "title": "Unidad de Contorno Corporal",
+  "intro": [
+   "Transformamos con tecnología no invasiva de última generación, diseñada para reafirmar la piel, mejorar la textura cutánea y reducir grasa localizada sin cirugía ni tiempo de recuperación. Cada protocolo se personaliza según el objetivo del paciente, ya sea definir, tonificar o levantar, con resultados progresivos y naturales. Contorno corporal de precisión, pensado para transformar su figura con el respaldo de la tecnología más avanzada de la región."
+  ],
+  "items": [
+   {
+    "name": "Flacidez y Reafirmación de la Piel",
+    "problema": "La pérdida de firmeza por envejecimiento, cambios hormonales o pérdida de peso.",
+    "procedimiento": "Técnicas como radiofrecuencia médica, ultrasonido focalizado o bioestimulación para tensar la piel de forma progresiva, plasma de helio, plasma de nitrógeno, láser.",
+    "puede": [
+     "Mejorar el tono y firmeza de zonas como abdomen, brazos o piernas.",
+     "Estimular el colágeno profundo.",
+     "Retrasar procedimientos quirúrgicos."
+    ],
+    "nopuede": [
+     "Eliminar piel sobrante marcada.",
+     "Actuar sin continuidad de sesiones."
+    ],
+    "resultados": "Contorno más firme, piel tersa y apariencia rejuvenecida.",
+    "extra": [],
+    "img": "/img/t/Flacidez-y-Reafirmacion-de-la-Piel.webp"
+   },
+   {
+    "name": "Celulitis y Mejora de la Textura Cutánea",
+    "problema": "Acumulación de grasa, retención de líquidos y cambios en el tejido conectivo que causan el “efecto piel de naranja”.",
+    "procedimiento": "Protocolos combinados con aparatología, drenaje linfático y productos médicos para remodelar la zona afectada.",
+    "puede": [
+     "Mejorar la textura cutánea.",
+     "Reducir visiblemente la celulitis.",
+     "Estimular la circulación."
+    ],
+    "nopuede": [
+     "Eliminar la celulitis de forma permanente.",
+     "Mostrar mejoría sin hábitos complementarios."
+    ],
+    "resultados": "Piel más lisa, menos irregularidades y mejor tono general.",
+    "extra": [],
+    "img": "/img/t/Celulitis-y-Mejora-de-la-Textura-Cutanea.webp"
+   },
+   {
+    "name": "Reducción de Grasa Localizada y Definición Corporal",
+    "problema": "Depósitos de grasa persistentes que no mejoran con dieta ni ejercicio.",
+    "procedimiento": "Uso de criolipólisis, ultrasonido o inyecciones lipolíticas en áreas específicas como abdomen, flancos o muslos.",
+    "puede": [
+     "Disminuir centímetros en zonas localizadas.",
+     "Mejorar contornos sin cirugía.",
+     "Complementar el ejercicio."
+    ],
+    "nopuede": [
+     "Reemplazar pérdida de peso general.",
+     "Eliminar tejido en casos de obesidad severa."
+    ],
+    "resultados": "Silueta más definida, volumen reducido y contorno armónico.",
+    "extra": [],
+    "img": "/img/t/Reduccion-de-Grasa-Localizada-y-Definicion-Corporal.webp"
+   },
+   {
+    "name": "Lifting No Invasivo de Glúteos y Tonificación Muscular",
+    "problema": "Glúteos planos, caída de tejido y falta de tonicidad muscular.",
+    "procedimiento": "Estimulación muscular mediante electromagnetismo de alta intensidad o bioestimulación con productos médicos.",
+    "puede": [
+     "Elevar el glúteo de forma natural.",
+     "Tonificar y reafirmar sin cirugía.",
+     "Definir los contornos musculares."
+    ],
+    "nopuede": [
+     "Aumentar volumen como una cirugía.",
+     "Lograr efectos duraderos sin mantenimiento."
+    ],
+    "resultados": "Glúteos más tonificados, elevados y contorno más juvenil.",
+    "extra": [],
+    "img": "/img/t/Lifting-No-Invasivo-de-Gluteos-y-Tonificacion-Muscular.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Flacidez-y-Reafirmacion-de-la-Piel.webp",
+   "/img/t/Celulitis-y-Mejora-de-la-Textura-Cutanea.webp",
+   "/img/t/Reduccion-de-Grasa-Localizada-y-Definicion-Corporal.webp",
+   "/img/t/Lifting-No-Invasivo-de-Gluteos-y-Tonificacion-Muscular.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "depilacion-laser-de-alta-precision",
+  "title": "Depilación Láser de Alta Precisión",
+  "intro": [
+   "Eliminamos el vello no deseado de forma definitiva con tecnología láser de última generación, segura y efectiva para todo tipo de piel. Cada tratamiento se ajusta según la zona, el tipo de vello y las características individuales de la piel, garantizando resultados progresivos con el menor número de sesiones posible. Depilación láser de precisión, respaldada por la experiencia de pioneros en tecnología láser en la región."
+  ],
+  "items": [
+   {
+    "name": "Depilación Láser de Alta Precisión",
+    "problema": "Vello no deseado, foliculitis o hiperpigmentación por depilación convencional.",
+    "procedimiento": "Aplicación de láser médico de última generación adaptado al tipo de piel y zona del cuerpo.",
+    "puede": [
+     "Reducir progresivamente el crecimiento del vello.",
+     "Eliminar foliculitis y vello encarnado.",
+     "Aclarar áreas pigmentadas por depilación."
+    ],
+    "nopuede": [
+     "Eliminar vello blanco, rubio o fino.",
+     "Ofrecer resultados óptimos en pocas sesiones."
+    ],
+    "resultados": "Piel suave, sin irritación y con reducción del vello hasta en un 90%.",
+    "extra": [],
+    "img": "/img/t/Depilacion-Laser-de-Alta-Precision-1.webp"
+   }
+  ],
+  "imgs": [
+   "/img/t/Depilacion-Laser-de-Alta-Precision-1.webp"
+  ],
+  "raw": []
+ },
+ {
+  "slug": "skin-care",
+  "title": "Skin Care",
+  "intro": [
+   "En Tabush Dermashop encontrará una amplia variedad de productos dermocosméticos, cuidadosamente seleccionados para cada tipo de piel y cada necesidad. Contamos con soluciones respaldadas por la ciencia para acompañarle en cada etapa del cuidado de su piel."
+  ],
+  "items": [
+   {
+    "name": "Sedes Tabush Dermashop",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [
+     "Avenida Escazú — Edificio AE 102, piso 1 y piso 5. Teléfono: 7004-0404"
+    ],
+    "img": null
+   },
+   {
+    "name": "El Encuentro San Carlos",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [
+     "Ciudad Quesada, barrio San Roque, Centro Comercial El Encuentro, segundo piso, contiguo a Toys. Teléfono: 7087-8899"
+    ],
+    "img": null
+   },
+   {
+    "name": "El Encuentro La Guácima",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [
+     "600 m al este de la salida Guácima–Las Vueltas de la Ruta 27, Alajuela."
+    ],
+    "img": null
+   },
+   {
+    "name": "Pérez Zeledón",
+    "problema": "",
+    "procedimiento": "",
+    "puede": [],
+    "nopuede": [],
+    "resultados": "",
+    "extra": [
+     "San Isidro del General, Barrio Cooperativa, contiguo a Seven Arquitectura. Teléfono: 8801-2626"
+    ],
+    "img": null
+   }
+  ],
+  "imgs": [
+   "/img/t/470308766_17992661183733081_7582215723488161276_n_1080.webp",
+   "/img/t/IMG_8751.webp",
+   "/img/t/470013228_17992661192733081_1233451587049426932_n_1080.webp",
+   "/img/t/DSC00677.webp"
+  ],
+  "raw": []
+ }
+]

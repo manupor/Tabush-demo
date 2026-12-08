@@ -1,73 +1,4 @@
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { SplitText } from 'gsap/SplitText';
-import { DrawSVGPlugin } from 'gsap/DrawSVGPlugin';
-import Lenis from 'lenis';
-
-gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin);
-
-const $ = (s, c = document) => c.querySelector(s);
-const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-const mm = gsap.matchMedia();
-const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-// ---------- Smooth scroll ----------
-const lenis = new Lenis({ wheelMultiplier: 0.8, lerp: 0.09 });
-lenis.on('scroll', ScrollTrigger.update);
-gsap.ticker.add((t) => lenis.raf(t * 1000));
-gsap.ticker.lagSmoothing(0);
-
-$$('a[href^="#"]').forEach((a) => {
-  a.addEventListener('click', (e) => {
-    const id = a.getAttribute('href');
-    if (id.length < 2) return;
-    const el = $(id);
-    if (!el) return;
-    e.preventDefault();
-    document.body.classList.remove('menu-open');
-    lenis.start();
-    lenis.scrollTo(el, { offset: id === '#inicio' ? 0 : -70, duration: 1.6 });
-  });
-});
-
-// ---------- Mobile menu ----------
-$('.nav_burger').addEventListener('click', () => {
-  const open = document.body.classList.toggle('menu-open');
-  open ? lenis.stop() : lenis.start();
-});
-
-// ---------- Mega menu image swap ----------
-const megaImg = $('.mega_card img');
-$$('.mega_link').forEach((l, i) => {
-  if (i === 0) l.classList.add('active');
-  l.addEventListener('mouseenter', () => {
-    $$('.mega_link').forEach((x) => x.classList.remove('active'));
-    l.classList.add('active');
-    if (megaImg.src.endsWith(l.dataset.img)) return;
-    gsap.to(megaImg, {
-      opacity: 0, scale: 1.04, duration: 0.18, onComplete: () => {
-        megaImg.src = l.dataset.img;
-        gsap.to(megaImg, { opacity: 1, scale: 1, duration: 0.4, ease: 'power2.out' });
-      },
-    });
-  });
-});
-const dropToggle = $('.nav_drop_toggle');
-dropToggle.addEventListener('click', () => {
-  const d = dropToggle.parentElement;
-  d.classList.toggle('open');
-  dropToggle.setAttribute('aria-expanded', d.classList.contains('open'));
-});
-
-// ---------- Navbar hide/show ----------
-const nav = $('.nav');
-let lastY = 0;
-lenis.on('scroll', ({ scroll }) => {
-  nav.classList.toggle('is-solid', scroll > 60);
-  if (scroll > 400 && scroll > lastY + 2) gsap.to(nav, { yPercent: -110, duration: 0.6, ease: 'power2.out', overwrite: true });
-  else if (scroll < lastY - 2 || scroll < 400) gsap.to(nav, { yPercent: 0, duration: 0.9, ease: 'back.out(0.6)', overwrite: true });
-  lastY = scroll;
-});
+import { gsap, ScrollTrigger, SplitText, lenis, $, $$, reduce, mm } from './core.js';
 
 // ---------- Preloader + hero intro ----------
 function intro() {
@@ -93,9 +24,6 @@ document.fonts.ready.then(intro);
 
 // Floating blobs + mouse parallax
 if (!reduce) {
-  $$('.blob').forEach((b, i) => {
-    gsap.to(b, { x: `random(-60,60)`, y: `random(-50,50)`, scale: `random(0.9,1.15)`, duration: 6 + i, ease: 'sine.inOut', yoyo: true, repeat: -1, repeatRefresh: true });
-  });
   const hero = $('.hero');
   const qx = gsap.quickTo('.glow--hero', 'x', { duration: 1.2, ease: 'power3' });
   const qy = gsap.quickTo('.glow--hero', 'y', { duration: 1.2, ease: 'power3' });
@@ -110,11 +38,6 @@ gsap.to('.hero_rings', { rotate: 40, scale: 1.1, ease: 'none', scrollTrigger: { 
 
 // ---------- Section titles ----------
 document.fonts.ready.then(() => {
-  $$('.section_title').forEach((t) => {
-    const s = SplitText.create(t, { type: 'words', wordsClass: 'word', mask: 'words' });
-    gsap.from(s.words, { yPercent: 110, rotation: 4, duration: 1, stagger: 0.07, ease: 'power2.out', scrollTrigger: { trigger: t, start: 'top 85%' } });
-  });
-  $$('.eyebrow:not(.hero_eyebrow)').forEach((e) => gsap.from(e, { x: -20, opacity: 0, duration: 1, scrollTrigger: { trigger: e, start: 'top 90%' } }));
   $$('.about_copy p, .feature_copy p:not(.eyebrow), .why_copy > p:not(.eyebrow), .doctor_copy > p:not(.eyebrow), .contact_copy > p:not(.eyebrow), .services_head .lead, .process_copy > p:not(.eyebrow)').forEach((p) => {
     gsap.from(p, { y: 30, opacity: 0, duration: 1.2, ease: 'power2.out', scrollTrigger: { trigger: p, start: 'top 90%' } });
   });
@@ -252,26 +175,6 @@ $('#contactForm').addEventListener('submit', (e) => {
   const f = new FormData(e.target);
   const msg = `Hola Tabush Dermatología, quisiera agendar una cita.%0A%0ANombre: ${f.get('nombre')} ${f.get('apellido')}%0ATeléfono: ${f.get('telefono')}%0AEmail: ${f.get('email')}%0AMensaje: ${f.get('mensaje')}`;
   window.open(`https://api.whatsapp.com/send?phone=50687135215&text=${msg.replace(/ /g, '%20')}`, '_blank');
-});
-
-// ---------- Footer ----------
-gsap.from('.footer_cols > div', { y: 30, opacity: 0, stagger: 0.1, duration: 1, scrollTrigger: { trigger: '.footer', start: 'top 85%' } });
-
-// ---------- WhatsApp floating ----------
-gsap.to('.whatsapp', { x: 0, opacity: 1, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: '.hero', start: 'bottom 60%', toggleActions: 'play none none reverse' } });
-
-// ---------- Magnetic buttons ----------
-mm.add('(hover: hover) and (min-width: 901px)', () => {
-  $$('.magnetic').forEach((b) => {
-    const qx = gsap.quickTo(b, 'x', { duration: 0.6, ease: 'power3' });
-    const qy = gsap.quickTo(b, 'y', { duration: 0.6, ease: 'power3' });
-    b.addEventListener('mousemove', (e) => {
-      const r = b.getBoundingClientRect();
-      qx((e.clientX - r.left - r.width / 2) * 0.3);
-      qy((e.clientY - r.top - r.height / 2) * 0.4);
-    });
-    b.addEventListener('mouseleave', () => { qx(0); qy(0); });
-  });
 });
 
 window.addEventListener('load', () => ScrollTrigger.refresh());
