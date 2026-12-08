@@ -62,12 +62,13 @@ gsap.from('.stat', { y: 40, opacity: 0, stagger: 0.12, duration: 1.2, scrollTrig
 gsap.from('.stat', { '--b': 0, scrollTrigger: { trigger: '.stats_grid', start: 'top 85%' } });
 
 // ---------- Services cards (Salvato-like) ----------
-const ctl = gsap.timeline({ scrollTrigger: { trigger: '.cards-trigger', start: 'top 75%' } });
-ctl.from('.tcard--center', { yPercent: 30, opacity: 0, scale: 0.85, duration: 1.4, ease: 'power3.out' })
-  .from('.tcard--left', { x: 216, opacity: 0, scale: 0.8, rotation: 8, duration: 1.8, ease: 'power3.out' }, '<0.25')
-  .from('.tcard--right', { x: -216, opacity: 0, scale: 0.8, rotation: -8, duration: 1.8, ease: 'power3.out' }, '<')
-  .from('.tcard_border', { inset: 0, opacity: 0, duration: 1.4, ease: 'power2.out' }, '<0.4')
-  .from('.tcard_label', { y: 20, opacity: 0, stagger: 0.1, duration: 0.8 }, '<0.3');
+$$('.tcard').forEach((c, i) => {
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '.cards_stage', start: 'top 78%' }, delay: i * 0.15 });
+  tl.from(c, { y: 90, opacity: 0, duration: 1.4, ease: 'power3.out' })
+    .from($('.tcard_img', c), { clipPath: 'inset(100% 0 0 0)', duration: 1.6, ease: 'expo.out' }, '<')
+    .from($('.tcard_img img', c), { scale: 1.35, duration: 2, ease: 'expo.out' }, '<')
+    .from($$('.tcard_n, .tcard_label', c), { y: 20, opacity: 0, stagger: 0.08, duration: 0.8, ease: 'power2.out' }, '<0.5');
+});
 
 // Infinite marquees with scroll-velocity boost
 const marquees = [];
@@ -159,8 +160,7 @@ const stl = gsap.timeline({ scrollTrigger: { trigger: '.statement', start: 'top 
 stl.from('.statement_text .sw', { opacity: 0, yPercent: 100, rotation: 10, duration: 1, stagger: 0.12, ease: 'power1.out' })
   .from('.sicon', { opacity: 0, xPercent: -100, rotation: 10, width: 0, duration: 1.6, stagger: 0.2, ease: 'power2.out' }, '<0.2')
   .from('.statement_sub', { y: 20, opacity: 0, duration: 1 }, '<0.6');
-gsap.to('.to-left .pillars_inner', { xPercent: -30, ease: 'none', scrollTrigger: { trigger: '.statement', start: 'top bottom', end: 'bottom top', scrub: true } });
-gsap.to('.to-right .pillars_inner', { xPercent: 0, ease: 'none', scrollTrigger: { trigger: '.statement', start: 'top bottom', end: 'bottom top', scrub: true } });
+gsap.from('.pcard', { y: 60, opacity: 0, duration: 1.2, ease: 'power3.out', stagger: { each: 0.08, grid: 'auto' }, scrollTrigger: { trigger: '.pillars', start: 'top 82%' } });
 
 // ---------- Contact ----------
 gsap.from('.contact_back', { opacity: 0, height: 200, duration: 3, ease: 'power2.out', scrollTrigger: { trigger: '.contact', start: 'top center' } });
